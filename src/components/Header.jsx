@@ -6,75 +6,54 @@ const Header = (props) => {
       <Content>
         <Logo>
           <a href="/home">
-            <img src="/images 2/home-logo.svg" alt="" />
+            <img src="/images 2/nav-work.svg" alt="" />
+            <img src="/images 2/jira.svg" alt="" />
           </a>
         </Logo>
-        <Search>
-          <div>
-            <input type="text" placeholder="Search" />
-          </div>
-          <SearchIcon>
-            <img src="/images 2/search-icon.svg" alt="" />
-          </SearchIcon>
-        </Search>
+
         <Nav>
           <NavListWrap>
             <NavList className="active">
               <a>
-                <img src="/images 2/nav-home.svg" alt="" />
-                <span>Home</span>
+                <span>Your Work</span>
+                <img src="/images 2/down-icon.svg" alt="" />
               </a>
             </NavList>
 
             <NavList>
               <a>
-                <img src="/images 2/nav-network.svg" alt="" />
-                <span>My Network</span>
+                <span>Projects</span>
+                <img src="/images 2/down-icon.svg" alt="" />
               </a>
             </NavList>
 
             <NavList>
               <a>
-                <img src="/images 2/nav-jobs.svg" alt="" />
-                <span>Jobs</span>
+                <span>Filters</span>
+                <img src="/images 2/down-icon.svg" alt="" />
               </a>
             </NavList>
 
             <NavList>
               <a>
-                <img src="/images 2/nav-messaging.svg" alt="" />
-                <span>Messaging</span>
+                <span>Dashboard</span>
+                <img src="/images 2/down-icon.svg" alt="" />
               </a>
             </NavList>
 
             <NavList>
               <a>
-                <img src="/images 2/nav-notifications.svg" alt="" />
-                <span>Notifications</span>
+                <span>People</span>
+                <img src="/images 2/down-icon.svg" alt="" />
               </a>
             </NavList>
 
             <User>
               <a>
-                <img src="/images 2/user.svg" alt="" />
-                <span>Me</span>
+                <span>Apps</span>
                 <img src="/images 2/down-icon.svg" alt="" />
               </a>
-
-              <SignOut>
-                <a>Sign Out</a>
-              </SignOut>
             </User>
-
-            <Work>
-              <a>
-                <img src="/images 2/nav-work.svg" alt="" />
-                <span>
-                  Work
-                  <img src="/images 2/down-icon.svg" alt="" />
-                </span>
-              </a>
-            </Work>
           </NavListWrap>
         </Nav>
       </Content>
@@ -96,14 +75,20 @@ const Container = styled.div`
 const Content = styled.div`
   display: flex;
   align-items: center;
-  margin: 0 auto;
+  margin: 0;
   min-height: 100%;
   max-width: 1128px;
 `;
 
 const Logo = styled.span`
-  margin-right: 8px;
-  font-size: 0px;
+  justify-content: center;
+
+  /* margin-right: 8px; */
+
+  width: 200px;
+  & > a {
+    display: flex;
+  }
 `;
 
 const Search = styled.div`
@@ -145,7 +130,7 @@ const SearchIcon = styled.div`
 `;
 
 const Nav = styled.nav`
-  margin-left: auto;
+  /* margin-left: auto; */
   display: block;
   @media (max-width: 768px) {
     position: fixed;
@@ -157,8 +142,9 @@ const Nav = styled.nav`
 `;
 
 const NavListWrap = styled.ul`
+  margin-left: 50px;
   display: flex;
-  flex-wrap: nowrap;
+
   list-style-type: none;
   .active {
     span:after {
@@ -182,7 +168,7 @@ const NavList = styled.li`
     align-items: center;
     background: transparent;
     display: flex;
-    flex-direction: column;
+    flex-direction: row;
     font-size: 12px;
     font-weight: 400;
     justify-content: center;
